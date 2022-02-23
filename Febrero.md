@@ -5,3 +5,6 @@ Durante esta semana he instalado y probado el nuevo sistema operativo Raspberry 
 Para instalar este sistema operativo he tenido que descargar la aplicación de Raspberry Imager en mi ordenador, instalarlo en la tarjeta micro SD y ponerlo en la Raspberry. Posteriormente tenía que instalar tensorflow, pero en este sistema operativo no es tan fácil como en otros, después de investigar durante horas encontré la solución aqui: https://tf.kmtea.eu/ .También instalé opencv y todas sus dependencias.
 
 Después de instalar todo era hora de probar si la cámara funciona bien, instalé la librería de picamera pero en este sistema operativo no funciona aún, ya que da un error de libmmal.so, por lo tanto para leer de la cámara tuve utilizar la función de OpenCV. 
+
+# Semana 2
+
