@@ -7,6 +7,6 @@ Intentaré conseguir esto en un ordenador de bajo rendimiento y bajo coste como 
 
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/raspberry3b%2B.jpg)
-
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/camara.jpg)
 
 
