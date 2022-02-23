@@ -2,6 +2,6 @@ En esta wiki iré contando mi progreso sobre mi Trabajo de Final de Grado (SISTE
 
 Intentaré conseguir esto en un ordenador de bajo rendimiento y bajo coste como es la raspberry pi 3b+
 # Herramientas:
--Raspberry Pi 3b+ 
+- Raspberry Pi 3b+ 
 
 
