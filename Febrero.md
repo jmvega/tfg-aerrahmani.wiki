@@ -28,5 +28,11 @@ Se puede ver que utilizando threads se obtiene una mejora de +10fps.
 
 # Semana 3
 
-Durante esta tercera semana de Febrero he querido implementar la detección de objetos utilizando opencv en la cpu de mi portátil.
+Durante esta tercera semana de Febrero he querido implementar la detección de objetos utilizando opencv en la cpu de mi portátil (i7-7700hq). Para esto he utilizado el modelo pre-entrenado MobileNetSSD_deploy.caffemodel, filtrando para que solo se detecten personas y para medir la distancia entre personas he utilizado la librería scipy (solo vale para medir distancias desde un determinado ángulo) utilizando como medida la distancia euclídea.
+
+Video demostración:
+
+
+
+
 
