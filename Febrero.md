@@ -15,4 +15,12 @@ Lo primero que observé al utilizar esta librería era que al visualizar la cám
 Para arreglar esto tuve que bajar la resolución a 640x480 y además utilizar threads para subir el rendimiento.
 
 Aquí un ejemplo del rendimiento de la cámara sin utilizar threads:
+
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/camara/rst.png)
+
+
+Y aquí un ejemplo del rendimiento utilizando threads:
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/camara/rct.png)
+
+Se puede ver que utilizando threads se obtiene una mejora de +10fps.
