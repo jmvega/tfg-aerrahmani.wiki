@@ -24,3 +24,9 @@ Y aquí un ejemplo del rendimiento utilizando threads:
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/camara/rct.png)
 
 Se puede ver que utilizando threads se obtiene una mejora de +10fps.
+
+
+# Semana 3
+
+Durante esta tercera semana de Febrero he querido implementar la detección de objetos utilizando opencv en la cpu de mi portátil.
+
