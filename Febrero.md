@@ -34,5 +34,9 @@ Video demostración:
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/videos/distancia_video.gif)
 
+En cuanto al rendimiento de este programa en mi cpu:
+
+
+
 
 
