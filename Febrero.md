@@ -40,4 +40,6 @@ En cuanto al rendimiento de este programa en mi cpu:
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/images/orct.png)
 
+Como podemos observar utilizando threads para leer los frames de la cámara hay una mejora de +15fps
+
 
