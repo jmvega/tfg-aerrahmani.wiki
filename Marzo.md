@@ -1,0 +1,3 @@
+# Semana 1 
+
+Después de lo que hice la semana pasada, era hora de comprobarlo en las raspberry, no pude conseguir que funcionase ya que obtengo errores de dependencias con el tendorflow. Tensroflow tiene problemas de dependencias con la librería object_detection, por lo que tuve que convertir mi modelo de tendorflow que utilicé en mi cpu a tensorflow lite, obteniendo un rendimiento de aproximadamente 2 fps en la raspberry y de 5 fps en la cpu de mi ordenador.
