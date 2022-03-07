@@ -36,7 +36,8 @@ Video demostración:
 
 En cuanto al rendimiento de este programa en mi cpu:
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/images/orst.png)
 
-
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/images/orct.png)
 
 
