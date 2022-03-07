@@ -32,7 +32,7 @@ Durante esta tercera semana de Febrero he querido implementar la detección de o
 
 Video demostración:
 
-![video demostracion](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/videos/distancia_video.mp4)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/SD_OpenCV/videos/distancia_video.mp4)
 
 
 
