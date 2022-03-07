@@ -42,4 +42,22 @@ En cuanto al rendimiento de este programa en mi cpu:
 
 Como podemos observar utilizando threads para leer los frames de la cámara hay una mejora de +15fps
 
+# Semana 4
+
+Para esta última semana de febrero lo que he hecho ha sido hacer lo mismo que la semana pasada solo que utilizando tensorflow para deep learning. Pasos:
+
+* 1. Lo primero que he hecho ha sido crear mi propio dataset, ya que por defecto aparacen 90 tipos de objectos diferentes y solo me interesa la etiqueta persona
+
+* 2. Descargar las imágenes de personas del dataset de coco
+* 3. Utilizar la herramienta labelImg para poder seleccionar el bounding box de la persona dentro de la imagen que me he descargado en el paso anterior
+* 4. Del paso anterior obtuve ficheros xml que definen el área de la persona dentro de la imagen, junto con las imágenes tendremos que dividir unas cuantas imágenes con sus respectivos ficheros xml para entrenamiento y el resto para tests.
+
+Para esta semana he utilzado el modelo de MobileNetSSD 320x320.
+
+Con esto he conseguido una media de 25 fps (en la cpu de mi portátil), aunque a veces da bajones hasta los 10 fps todo esto con una resolución de 640x480, una mejora de unos 10 fps con respecto a mis pruebas de la semana pasada.
+
+
+
+
+
 
