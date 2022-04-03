@@ -35,7 +35,7 @@ También se puede hacer una cuantización del modelo, esto se utiliza para optim
 
 Durante estas semanas también he creado dataset para detección de mascarillas:
 
-![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mascarillasubida.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mascarillapuesta.png)
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mascarillabajada.png)
 
