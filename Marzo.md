@@ -28,7 +28,7 @@ Observando los resultados que he obtenido he visto que las arquitecturas 1 y 2 d
 
 También se puede hacer una cuantización del modelo, esto se utiliza para optimizar el modelo y reducir el tamaño y la latencia de este.
 
-![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/esquemalite.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/esquemalite.jpg)
 
 
 
