@@ -30,5 +30,9 @@ También se puede hacer una cuantización del modelo, esto se utiliza para optim
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/esquemalite.jpg)
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/esquemalite2.jpg)
+
+
+
 
 
