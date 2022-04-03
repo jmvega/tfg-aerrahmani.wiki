@@ -26,7 +26,9 @@ ARQ2:
 
 Observando los resultados que he obtenido he visto que las arquitecturas 1 y 2 dan una latencia mayor que la arquitectura 0, también tienen una precisión ligeramente mayor, pero para la raspberry se prefiere tener una mejor latencia que una mejor precisión, por lo tanto he elegido la arquitectura EfficientDet-Lite0.
 
+También se puede hacer una cuantización del modelo, esto se utiliza para optimizar el modelo y reducir el tamaño y la latencia de este.
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/esquemalite.png)
 
 
 
