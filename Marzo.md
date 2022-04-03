@@ -24,6 +24,8 @@ ARQ2:
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/eff2.png)
 
+Observando los resultados que he obtenido he visto que las arquitecturas 1 y 2 dan una latencia mayor que la arquitectura 0, también tienen una precisión ligeramente mayor, pero para la raspberry se prefiere tener una mejor latencia que una mejor precisión, por lo tanto he elegido la arquitectura EfficientDet-Lite0.
+
 
 
 
