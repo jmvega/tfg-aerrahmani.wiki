@@ -8,7 +8,7 @@ Después de tener muchos problemas con la instalación de la librería de object
 
 Lo primero que hice fue elegir una arquitectura de modelo de detección de objetos (EfficientDet-Lite[0-4]). Las diferencias entre estas arquitecturas son la latencia y la precisión de cada una de ellas.
 
-![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/arquitectura.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/arquitecturas.png)
 
 
 
