@@ -10,6 +10,20 @@ Lo primero que hice fue elegir una arquitectura de modelo de detección de objet
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/arquitecturas.png)
 
+Ahora toca elegir una de estas arquitecturas probando cual es la más adecuada para este caso:
+
+ARQ0:
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/eff0.png)
+
+ARQ1:
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/eff1.png)
+
+ARQ2:
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/eff2.png)
+
 
 
 
