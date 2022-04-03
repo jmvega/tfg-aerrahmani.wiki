@@ -1,3 +1,14 @@
 # Semana 1 
 
-Después de lo que hice la semana pasada, era hora de comprobarlo en las raspberry, no pude conseguir que funcionase ya que obtengo errores de dependencias con el tensorflow. Tensorflow tiene problemas de dependencias con la librería object_detection, por lo que tuve que convertir mi modelo de tensorflow que utilicé en mi cpu a tensorflow lite, obteniendo un rendimiento de aproximadamente 2 fps en la raspberry y de 5 fps en la cpu de mi ordenador.
+Después de lo que hice la semana pasada, era hora de comprobarlo en la raspberry, no pude conseguir que funcionase ya que obtengo errores de dependencias con el tensorflow. Tensorflow tiene problemas de dependencias con la librería object_detection, por lo que tuve que convertir mi modelo de tensorflow que utilicé en mi cpu a tensorflow lite, obteniendo un rendimiento de aproximadamente 2 fps en la raspberry y de 5 fps en la cpu de mi ordenador.
+
+# Semana 3 y 4
+
+Después de tener muchos problemas con la instalación de la librería de object_detector con tensorflow en la raspberry he decidido crear todos los modelos en mi ordenador y convertirlos a tensorflow lite y de esta manera utilizar estos modelos creados en la raspberry. Para poder crear estos modelos hay que instalar: tflite-model-maker y pycocotools.
+
+Lo primero que hice fue elegir una arquitectura de modelo de detección de objetos (EfficientDet-Lite[0-4]). Las diferencias entre estas arquitecturas son la latencia y la precisión de cada una de ellas.
+
+
+
+
+
