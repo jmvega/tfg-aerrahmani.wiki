@@ -39,6 +39,8 @@ Durante estas semanas también he creado dataset para detección de mascarillas:
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mascarillabajada.png)
 
+Podemos observar que incluso con las mascarilla mal puesta la detecta como si no la llevase.
+
 
 
 
