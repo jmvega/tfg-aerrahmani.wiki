@@ -40,3 +40,5 @@ Cuando el usuario se haya autenticado podrá observar la siguiente pantalla en e
 
 En estas imágenes podemos observar como funciona la detección con distintos ángulos.
 Se puede observar que cuando la persona está de frente tiene un 90% o más de fiabilidad, mientras que de perfil tiene un 70%, esto se debe a que las imágenes con las que he entrenado el detector son en su mayoría caras de frente.
+
+Para la próxima semana debo cambiar la manera en la que se envían los correos ya que gmail dejará de funcionar para estos casos, y hacer que el servidor funcione con una IP fija.
