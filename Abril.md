@@ -20,3 +20,5 @@ Para iniciar sesión, el servidor comprobará en el archivo login.txt si el usua
  2) El servidor comprueba que existe usuario y envía al correo una código de un solo uso
  3) El usuario introduce el código correspondiente
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/login.png)
+
