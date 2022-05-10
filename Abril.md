@@ -26,5 +26,16 @@ Para iniciar sesión, el servidor comprobará en el archivo login.txt si el usua
 
 Esta imagen corresponde con la primera pantalla del login, en el que el único usuario permitido debe iniciar sesión.
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/auth.png)
 
+Esta segunda pantalla aparecerá cuando el usuario inicie sesión de manera satisfactoria, en la que se envía un secreto al correo del usuario, posteriormente este debe copiar el código y pegarlo en la aplicación de Google Authenticator y seleccionar el código con tiempo, en el que pasado un tiempo el código dejará de tener validez y se tendrá que pedir otro secreto, cuando se obtiene el código temporal se deberá introducir en esta la pantalla de la imagen superior.
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/1.png)
+
+Cuando el usuario se haya autenticado podrá observar la siguiente pantalla en el que aparecerá el vídeo con las detecciones en tiempo real
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/2.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/3.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/4.png)
+
+En estas imágenes podemos observar como funciona la detección con distintos ángulos.
