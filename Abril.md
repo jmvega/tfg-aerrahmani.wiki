@@ -6,6 +6,8 @@ De momento he creado una aplicación para poder utilizar Flask en localhost, má
 
 # Implementación 2FA
 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/2fa.png)
+
 Lo primero que he hecho ha sido almacenar en un archivo el usuario que tiene permiso para poder acceder a la aplicación de la siguiente manera: 
 1) Login
 2) Contraseña del ususario (hash)
@@ -21,4 +23,8 @@ Para iniciar sesión, el servidor comprobará en el archivo login.txt si el usua
  3) El usuario introduce el código correspondiente
 
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/ServerFlask/images/login.png)
+
+Esta imagen corresponde con la primera pantalla del login, en el que el único usuario permitido debe iniciar sesión.
+
+
 
