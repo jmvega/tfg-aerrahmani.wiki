@@ -6,3 +6,5 @@ Estos son los campos que hay en la base de datos:
 * Email
 * Usuario
 * Contraseña hasheada
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/ejemplobd.png)
