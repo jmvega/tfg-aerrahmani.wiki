@@ -24,4 +24,9 @@ Esto lo he conseguido utilizando el SMTP (simple mail transfer protocol), he aqu
 * El SMTP del receptor busca en la DB si existe ese correo y envía el mensaje al correo cliente.
 * Por último el receptor recibe el mensaje
 
+Aquí el funcionamiento con un diagrama: 
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/smtp.png)
+
+https://www.afternerd.com/blog/smtp/
+
 Para enviar los emails utilizo el puerto 587, ¿por qué?, utilizo el puerto 587 ya que tanto el 587 como el 588 utilizan TLS (seguridad de capa de transporte )lo que hace que el envío de emails sean seguros y se garantice que llegan al usuario
