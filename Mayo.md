@@ -15,3 +15,13 @@ La base de datos y la aplicación se ejecutan a la vez.
 * Es mucho mejor para aplicaciones sencillas (como es mi caso), mysql tiene una lista larga de tipos de datos, mientras que sqlite solo acepta Integer, Real, Text y Blob, como solo necesito datos de tipo texto he elegido sqlite
 * Útil para sitios con pocos recursos (caso de servidor en la raspberry).
 * Útil para servidores con pocos usuarios (como es el caso), sqlite tiene consultas más lentas que mysql pero para este caso no afecta.
+
+También he añadido un nuevo método de envío de email (para verificar al usuario con 2FA), antes utilizaba gmail para poder enviar email pero el 31 de mayo de 2022 gmail dejará de aceptar el servicio de mensajería de terceros, por lo tanto he conseguido el mismo funcionamiento utilizando Outlook.
+
+Esto lo he conseguido utilizando el SMTP (simple mail transfer protocol), he aquí el funcionamiento de este protocolo:
+* El servidor del emisor se comunica son un servidor DNS para poder obtener la IP del receptor y este servidor puede brindarle una o más IPs
+* El cliente se conecta al servidor SMTP y comunica dirección del remitente, destinatario y el cuerpo del mensaje.
+* El SMTP del receptor busca en la DB si existe ese correo y envía el mensaje al correo cliente.
+* Por último el receptor recibe el mensaje
+
+Para enviar los emails utilizo el puerto 587, ¿por qué?, utilizo el puerto 587 ya que tanto el 587 como el 588 utilizan TLS (seguridad de capa de transporte )lo que hace que el envío de emails sean seguros y se garantice que llegan al usuario
