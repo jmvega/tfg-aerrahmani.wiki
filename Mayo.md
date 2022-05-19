@@ -32,3 +32,9 @@ https://www.afternerd.com/blog/smtp/
 Para enviar los emails utilizo el puerto 587, ¿por qué?, utilizo el puerto 587 ya que tanto el 587 como el 588 utilizan TLS (seguridad de capa de transporte )lo que hace que el envío de emails sean seguros y se garantice que llegan al usuario
 
 Por último he creado una función de galería dentro del servidor, por lo tanto el usuario puede observar el vídeo de la detección en directo pero también al darle al botón de la galería podrá observar las imágenes de las caras de las personas de aquellas personas que no lleven mascarillas.
+
+Lo primero que se podrá observar al pasar la parte de autenticación será la siguiente pantalla: 
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/option.png)
+
+En esta pantalla el usuario deberá elegir entre visualizar la detección en tiempo real o visualizar la galería de imágenes de aquellos que iban sin mascarilla.
