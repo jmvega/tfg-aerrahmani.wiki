@@ -40,4 +40,4 @@ Lo primero que se podrá observar al pasar la parte de autenticación será la s
 En esta pantalla el usuario deberá elegir entre visualizar la detección en tiempo real o visualizar la galería de imágenes de aquellos que iban sin mascarilla.
 
 Para comprobar esto se puede observar el siguiente vídeo: 
-![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/videomask.mp4)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mask.gif)
