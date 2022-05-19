@@ -43,6 +43,6 @@ Para comprobar esto se puede observar el siguiente vídeo:
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/mask.gif)
 
 Ahora después de la detección podemos observar la galería: 
-![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/galeria.png)
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/galería.png)
 
 Como podemos observar la galería contiene imágenes sin mascarilla, también en la parte superior izquierda hay un botón para poder volver a la parte de visualizar la detección en tiempo real
