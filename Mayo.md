@@ -46,3 +46,13 @@ Ahora después de la detección podemos observar la galería:
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/galería.png)
 
 Como podemos observar la galería contiene imágenes sin mascarilla, también en la parte superior izquierda hay un botón para poder volver a la parte de visualizar la detección en tiempo real
+
+
+# Semana 3
+
+En esta semana he hecho los siguientes cambios:
+- Añadido tiempos de envío de emails
+- Túnel para poder acceder a la app a través de la red
+
+He añadido delay entre los emails que se envían al detectar a una persona (para poder avisar en tiempo real). He creado 3 opciones: cada 30s, cada 1 minuto y cada 2 minutos. No se puede enviar email por cada detección porque outlook detecta que se envían demasiados y bloquea la cuenta
+
