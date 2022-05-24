@@ -55,6 +55,8 @@ En esta semana he hecho los siguientes cambios:
 - Túnel para poder acceder a la app a través de la red
 
 He añadido delay entre los emails que se envían al detectar a una persona (para poder avisar en tiempo real). He creado 3 opciones: cada 30s, cada 1 minuto y cada 2 minutos. No se puede enviar email por cada detección porque outlook detecta que se envían demasiados y bloquea la cuenta. Aquí como se ve la página:
+
+
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/deteccion1.png)
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/detecciones2.png)
 
