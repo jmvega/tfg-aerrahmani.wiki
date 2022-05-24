@@ -62,4 +62,8 @@ He añadido delay entre los emails que se envían al detectar a una persona (par
 
 También he conseguido que la aplicación sea visible a través de la red. Para esto he utilizado varios servicios de túneles: socketpx,ngrok y localtunnel. Finalmente, después de varias pruebas, me he decantado por localtunnel ya que es más facil de usar y se puede crear un nombre de dominio, además de ser gratuito.
 
+En la siguiente imagen se puede observar como la aplicación está utilizando https:
+
+![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/localtunnel1.png)
+
 
