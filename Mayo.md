@@ -58,3 +58,6 @@ He añadido delay entre los emails que se envían al detectar a una persona (par
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/deteccion1.png)
 ![](https://github.com/jmvega/tfg-aerrahmani/blob/main/images/detecciones2.png)
 
+También he conseguido que la aplicación sea visible a través de la red. Para esto he utilizado varios servicios de túneles: socketpx,ngrok y localtunnel. Finalmente, después de varias pruebas, me he decantado por localtunnel ya que es más facil de usar y se puede crear un nombre de dominio, además de ser gratuito.
+
+
